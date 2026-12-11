@@ -3,7 +3,6 @@
 // Surname: Vijayakumar
 // Student ID: 241ADB185
 // Resources used: ChatGPT (AI assistance).
-// websites, or books used, following the course citation requirements.
 
 package main
 
